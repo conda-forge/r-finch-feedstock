@@ -3,7 +3,7 @@
 
 package:
   name: r-finch
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0bc540ad43b0a6754f93cb109fb75d888c75090611ad27be61c0105dbb8af960
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
